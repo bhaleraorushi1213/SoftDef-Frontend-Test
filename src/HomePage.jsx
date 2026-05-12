@@ -6,10 +6,11 @@ import PlantCard from "./components/PlantCard.jsx";
 import TopSellingPlants from "./components/TopSellingPlants.jsx";
 import TrendyPlants from "./components/TrendyPlants.jsx";
 import Navbar from "./components/Navbar.jsx";
+import BackImg from "./assets/images/bg-img.jpg";
 
 const HomePage = () => {
 	const myStyle = {
-		backgroundImage: "url('../src/assets/images/bg-img.jpg')",
+		backgroundImage: `url(${BackImg})`,
 		height: "100%",
 		width: "100%",
 		backgroundSize: "cover",
