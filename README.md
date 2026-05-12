@@ -1,16 +1,138 @@
-# React + Vite
+# 🌿 FloraVision
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React plant store landing page featuring a hero section, trendy and top-selling plant listings, customer reviews, and a newsletter footer — all styled with glassmorphism and a nature-inspired dark theme.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Prerequisites
 
-## React Compiler
+Make sure you have the following installed:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [Node.js](https://nodejs.org/) v18 or higher
+- npm v9+ (comes with Node) or [Yarn](https://yarnpkg.com/)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/floravision.git
+cd floravision
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+or with Yarn:
+
+```bash
+yarn
+```
+
+### 3. Start the development server
+
+```bash
+npm run dev
+```
+
+or with Yarn:
+
+```bash
+yarn dev
+```
+
+The app will be available at **http://localhost:5173** (Vite default).
+
+---
+
+## Project Structure
+
+```
+src/
+├── assets/
+│   └── images/          # All image assets (logos, plant photos, profile pics)
+├── components/
+│   ├── Navbar.jsx
+│   ├── HeroSection.jsx
+│   ├── PlantCard.jsx
+│   ├── TrendyPlants.jsx
+│   ├── TopSellingPlants.jsx
+│   ├── CustomerReview.jsx
+│   ├── OurBestSection.jsx
+│   ├── StarRating.jsx
+│   └── Footer.jsx
+├── utils/
+│   └── constants.js     # Shared styles (glassStyle) and data (plantsInfo, customerReviews)
+└── HomePage.jsx
+```
+
+---
+
+## Building for Production
+
+```bash
+npm run build
+```
+
+Output will be in the `dist/` folder. Preview the production build locally with:
+
+```bash
+npm run preview
+```
+
+---
+
+## Tech Stack
+
+- [React](https://react.dev/) — UI library
+- [Vite](https://vitejs.dev/) — build tool and dev server
+- [Tailwind CSS](https://tailwindcss.com/) — utility-first styling
+- [Lucide React](https://lucide.dev/) — icons
+
+---
+
+## Tailwind CSS Setup
+
+If Tailwind isn't configured yet, run:
+
+```bash
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+```
+
+Then make sure your `tailwind.config.js` includes your source files:
+
+```js
+export default {
+  content: ["./index.html", "./src/**/*.{js,jsx}"],
+  theme: { extend: {} },
+  plugins: [],
+};
+```
+
+And import Tailwind in your `src/index.css`:
+
+```css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+```
+
+---
+
+## Responsive Breakpoints
+
+The UI is designed mobile-first using Tailwind's standard breakpoints:
+
+| Breakpoint | Width      | Layout         |
+|------------|------------|----------------|
+| default    | < 640px    | Single column  |
+| `sm`       | ≥ 640px    | 2-column cards |
+| `lg`       | ≥ 1024px   | Full desktop   |
+
+Large-screen layouts are preserved exactly as originally designed.
