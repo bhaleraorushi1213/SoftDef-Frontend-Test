@@ -32,9 +32,32 @@ const TopSellingPlants = () => {
   }
 
   return (
-    <div className="pt-16 lg:pt-[176px] mb-6 lg:mb-[43px]">
-      <div className="text-3xl sm:text-4xl lg:text-[55px] font-semibold text-center pb-10 lg:pb-[84px]">
+    <div className="pt-16 lg:pt-[176px] mb-6 lg:mb-[43px] relative">
+      <div className="text-3xl sm:text-4xl lg:text-[55px] font-semibold text-center pb-10 lg:pb-[84px] ">
         Our Top Selling Plants
+      </div>
+      <div className="hidden lg:block" style={{ position: "absolute", top: "175px", left: "34%" }}>
+        <svg width="64" height="66" viewBox="0 0 64 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path opacity="0.5" d="M2.5 0V43C2.5 54.0457 11.4543 63 22.5 63H64" stroke="url(#paint0_linear_11_55)" stroke-width="5" />
+          <defs>
+            <linearGradient id="paint0_linear_11_55" x1="63.5" y1="63" x2="-4.5" y2="-6" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FBD300" />
+              <stop offset="1" stop-color="white" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div className="hidden lg:block" style={{position: "absolute", top: "165px", right: "34%"}}>
+        <svg width="64" height="66" viewBox="0 0 64 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path opacity="0.5" d="M61.5 65.5V22.5C61.5 11.4543 52.5457 2.50001 41.5 2.50001L1.09971e-05 2.50001" stroke="url(#paint0_linear_11_56)" stroke-width="5" />
+          <defs>
+            <linearGradient id="paint0_linear_11_56" x1="0.500012" y1="2.50001" x2="68.5" y2="71.5" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FBD300" />
+              <stop offset="1" stop-color="white" />
+            </linearGradient>
+          </defs>
+        </svg>
+
       </div>
       <div className="flex justify-center sm:justify-between flex-wrap gap-6 sm:gap-0 mt-16 lg:mt-[130px]" >
         {renderPlantCard()}

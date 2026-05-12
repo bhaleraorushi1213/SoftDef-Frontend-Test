@@ -6,8 +6,31 @@ import MarketLogo from "../assets/images/market-logo.png";
 const TrendyPlants = () => {
 
   return (
-    <div>
+    <div className="relative">
       <div className="relative text-center font-semibold text-3xl sm:text-4xl lg:text-[55px]">Our Trendy plants</div>
+      <div className="hidden lg:block" style={{ position: "absolute", top: "-7px", left: "36.8%" }}>
+        <svg width="64" height="66" viewBox="0 0 64 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path opacity="0.5" d="M2.5 0V43C2.5 54.0457 11.4543 63 22.5 63H64" stroke="url(#paint0_linear_11_51)" stroke-width="5" />
+          <defs>
+            <linearGradient id="paint0_linear_11_51" x1="63.5" y1="63" x2="-4.5" y2="-6" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FBD300" />
+              <stop offset="1" stop-color="white" />
+            </linearGradient>
+          </defs>
+        </svg>
+
+      </div>
+      <div className="hidden lg:block" style={{ position: "absolute", top: "-10px", right: "37%" }}>
+        <svg width="64" height="66" viewBox="0 0 64 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path opacity="0.5" d="M61.5 65.5V22.5C61.5 11.4543 52.5457 2.50001 41.5 2.50001L1.09971e-05 2.50001" stroke="url(#paint0_linear_11_52)" stroke-width="5" />
+          <defs>
+            <linearGradient id="paint0_linear_11_52" x1="0.500012" y1="2.50001" x2="68.5" y2="71.5" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FBD300" />
+              <stop offset="1" stop-color="white" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
       <div className="flex flex-col lg:flex-row justify-between items-center rounded-[60px] lg:rounded-[151px] mt-28 lg:mt-[79px] lg:max-h-[526px] px-6 sm:px-10 lg:ps-[72px] lg:pe-[45px] py-8 lg:py-0 gap-6 lg:gap-0" style={glassStyle}>
         <div className="flex justify-center lg:block w-full lg:w-auto">
           <img src={PlantainLilies} alt="Desk Plant" className="w-[320px] sm:w-[320px] lg:w-[601px] lg:h-[732px] object-cover pt-0 -mt-28 lg:-mt-52 relative block" />
@@ -50,4 +73,4 @@ const TrendyPlants = () => {
   )
 }
 
-export default TrendyPlants
+export default TrendyPlants;

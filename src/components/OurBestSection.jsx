@@ -10,7 +10,7 @@ const OurBestSection = () => {
       <div className="flex flex-col items-center justify-center text-[55px] font-semibold mb-[242px]">
         Our Best o2
       </div>
-      <div className="hidden lg:block" style={{ position: "absolute", top: "15px", left: "39.3%" }}>
+      <div className="hidden lg:block" style={{ position: "absolute", top: "14px", left: "40%" }}>
         <svg width="74" height="74" viewBox="0 0 74 74" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M2.5 2.5L2.5 48.5C2.5 61.2026 12.7975 71.5 25.5 71.5H71" stroke="url(#paint0_linear_11_186)" strokeWidth="5" strokeLinecap="round" />
           <defs>
@@ -22,7 +22,7 @@ const OurBestSection = () => {
           </defs>
         </svg>
       </div>
-      <div className="hidden lg:block" style={{ position: "absolute", top: "-8px", right: "39%" }}>
+      <div className="hidden lg:block" style={{ position: "absolute", top: "-2px", right: "39.8%" }}>
         <svg width="74" height="74" viewBox="0 0 74 74" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M71 71.5L71 25.5C71 12.7974 60.7025 2.5 48 2.5L2.49999 2.50001" stroke="url(#paint0_linear_11_185)" strokeWidth="5" strokeLinecap="round" />
           <defs>
